@@ -19,7 +19,6 @@ const dbConnection = async () => {
         mongoose.set("strictQuery", false);
 
         await mongoose.connect(mongo_cnn, {
-            useNewUrlParser: true,
         });
 
         console.log('Database is running on mongoDB')
